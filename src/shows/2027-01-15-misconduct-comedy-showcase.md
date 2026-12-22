@@ -1,7 +1,7 @@
 ---
 layout: show.njk
 title: Misconduct Comedy Showcase
-showDate: December 18, 2026
+showDate: January 15, 2027
 subtitle: Featuring Philly's Best Standup Acts
 description: Need date night plans? Or just a fun hang with friends? Misconduct
   Comedy has got you covered with Philly's best comedians in a cozy venue.
@@ -9,8 +9,8 @@ description: Need date night plans? Or just a fun hang with friends? Misconduct
   local comedians and rising stars. An unforgettable night of laughs in the
   heart of Center City. 21+ only.
 showtimes:
-  - startDate: 2026-12-18T20:00:00.000-05:00
-    endDate: 2026-12-18T21:30:00.000-05:00
+  - startDate: 2027-01-15T20:00:00.000-05:00
+    endDate: 2027-01-15T21:30:00.000-05:00
     ticketUrl: https://www.eventbrite.com/e/misconduct-comedy-show-featuring-phillys-best-standup-acts-december-tickets-2004329396179
     eventbriteEventId: "2004329396179"
     ticketPrice: 20
@@ -35,7 +35,7 @@ images:
     src: /photos/shows/CharlieG.webp
 priceCurrency: USD
 ticketSaleStart: 2026-11-03T12:00:00.000-05:00
-ticketSaleEnd: 2026-12-18T20:00:00.000-05:00
+ticketSaleEnd: 2027-01-15T20:00:00.000-05:00
 totalTickets: 40
 showType: Showcase
 featured: true
